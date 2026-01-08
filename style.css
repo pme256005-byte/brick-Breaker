@@ -1,0 +1,69 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: #0a0a16;
+    font-family: 'Courier New', monospace;
+    overflow: hidden;
+}
+
+#gameContainer {
+    position: relative;
+    width: 600px;
+    height: 400px;
+}
+
+canvas {
+    border-radius: 8px;
+    box-shadow: 0 0 30px rgba(0, 150, 255, 0.3);
+}
+
+#gameInfo {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    color: #0af;
+    font-size: 18px;
+    text-shadow: 0 0 5px #0af;
+    z-index: 10;
+}
+
+#gameOver {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: #f0f;
+    font-size: 32px;
+    text-shadow: 0 0 10px #f0f;
+    display: none;
+    z-index: 10;
+}
+
+#startBtn {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background: rgba(0, 170, 255, 0.2);
+    color: #0af;
+    border: 2px solid #0af;
+    padding: 10px 20px;
+    font-size: 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    z-index: 10;
+    transition: all 0.3s;
+}
+
+#startBtn:hover {
+    background: rgba(0, 170, 255, 0.4);
+    box-shadow: 0 0 15px #0af;
+}
